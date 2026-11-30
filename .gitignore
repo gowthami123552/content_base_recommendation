@@ -1,1 +1,11 @@
+# Ignore generated model files
+models/
+*.pkl
+*.joblib
 
+# Python files
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
